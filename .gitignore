@@ -1,0 +1,26 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Models (বড় ফাইল গিটে রাখা উচিত নয়)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.pkl
+models/*.joblib
+
+# MLflow & Logs
+mlruns/
+mlflow.db
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,23 @@
+data_ingestion:
+  dataset_handle: "mlg-ulb/creditcardfraud"
+  raw_data_dir: "data/raw"
+  raw_file_name: "creditcard.csv"
+
+data_preprocessing:
+  processed_data_dir: "data/processed"
+  train_file: "train.csv"
+  test_file: "test.csv"
+  target_column: "Class"
+  test_size: 0.2
+  random_state: 42
+
+model_training:
+  model_dir: "models"
+  model_name: "fraud_lgbm_model.joblib"
+  scaler_name: "scaler.joblib"
+  params:
+    n_estimators: 200
+    learning_rate: 0.05
+    max_depth: 6
+    class_weight: "balanced"
+    random_state: 42
